@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "email": "admin@a.pl",
+      "passwordHash": "$2b$10$UQDQmn3rrIFQ444Qhf4zrep2hayMJuKlTp8pfQeOw.AJEyQB.XLOG",
+      "role": "ADMIN"
+    },
+    {
+      "id": "u2",
+      "email": "driver@a.pl",
+      "passwordHash": "$2b$10$C5hbUvvGBvlhwAjBusZ3Iet/ZskqKTMQ5pmXdycmXX5HD1sqUl0Sy",
+      "role": "DRIVER"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "cmrsP9NrPd_0n7aL0WP_1",
+      "title": "Dostawa test",
+      "status": "PENDING",
+      "items": [
+        {
+          "id": "NSXWEcMB65KYWOxCw3aPb",
+          "name": "Paczka A",
+          "qty": 1,
+          "done": false
+        },
+        {
+          "id": "8yYFKStQrjxjo2aUS3Rfd",
+          "name": "Paczka B",
+          "qty": 2,
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d1",
+      "title": "Dostawa AKTYWNA #1",
+      "status": "PENDING",
+      "items": [
+        {
+          "id": "i1",
+          "name": "Paczka A",
+          "qty": 2,
+          "done": false
+        },
+        {
+          "id": "i2",
+          "name": "Paczka B",
+          "qty": 1,
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Dostawa ZREALIZOWANA #2",
+      "status": "DONE",
+      "items": [
+        {
+          "id": "i3",
+          "name": "Paleta X",
+          "qty": 1,
+          "done": true
+        }
+      ]
+    }
+  ]
+}
